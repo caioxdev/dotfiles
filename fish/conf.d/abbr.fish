@@ -1,0 +1,15 @@
+if status is-interactive
+    abbr -a gs 'git status'
+    abbr -a ga 'git add'
+    abbr -a gc 'git commit -m'
+    abbr -a gp 'git push'
+    abbr -a gpl 'git pull'
+    abbr -a gl 'git log --oneline'
+    abbr -a gd 'git diff'
+    abbr -a dni 'sudo dnf install'
+    abbr -a dnr 'sudo dnf remove'
+    abbr -a dnu 'sudo dnf upgrade'
+    abbr -a dns 'dnf search'
+    abbr -a .. 'cd ..'
+    abbr -a ... 'cd ../..'
+end
