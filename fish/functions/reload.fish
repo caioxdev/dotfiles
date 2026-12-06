@@ -1,3 +1,3 @@
-function reload --description "recarrega o fish"
+function reload --description 'recarrega o fish'
     exec fish
 end

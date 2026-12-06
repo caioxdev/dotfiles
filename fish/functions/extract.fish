@@ -1,4 +1,4 @@
-function extract --description "extrai qualquer arquivo"
+function extract --description 'extrai qualquer arquivo'
     for f in $argv
         switch $f
             case '*.tar.gz' '*.tgz'
