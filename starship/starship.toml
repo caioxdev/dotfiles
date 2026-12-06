@@ -1,0 +1,84 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+command_timeout = 500
+
+format = """
+$username$hostname$directory$git_branch$git_status\
+$python$nodejs$rust$golang$java$lua$c$docker_context\
+$cmd_duration
+$character"""
+
+right_format = "$time"
+
+[character]
+success_symbol = "[❯](bold #ff6a00)"
+error_symbol = "[❯](bold #ff0000)"
+
+[username]
+show_always = false
+style_user = "bold #ffa500"
+format = "[$user]($style) "
+
+[hostname]
+ssh_only = true
+style = "bold #ffa500"
+format = "[@$hostname]($style) "
+
+[directory]
+style = "bold #ffd000"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " 󰌾"
+
+[git_branch]
+symbol = " "
+style = "bold #ff4500"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "bold #ff6a00"
+format = '([\[$all_status$ahead_behind\]]($style) )'
+
+[python]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[nodejs]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[rust]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[golang]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[java]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[lua]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[c]
+style = "#ffd000"
+format = '[$symbol($version )]($style)'
+
+[docker_context]
+style = "#ffa500"
+format = '[$symbol$context]($style) '
+
+[cmd_duration]
+min_time = 2000
+style = "bold #ffa500"
+format = "[⏱ $duration]($style) "
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "#ff6a00"
+format = "[$time]($style)"
