@@ -1,1 +1,11 @@
 fish/fish_variables
+fish/completions/
+fish/conf.d/autopair.fish
+fish/conf.d/done.fish
+fish/conf.d/fzf.fish
+fish/functions/_autopair_*.fish
+fish/functions/_fzf_*.fish
+fish/functions/__bass.py
+fish/functions/bass.fish
+fish/functions/fisher.fish
+fish/functions/fzf_configure_bindings.fish
