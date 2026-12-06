@@ -59,10 +59,10 @@ vec2 getRectangleCenter(vec4 rectangle) {
 
 const vec4 TRAIL_COLOR = vec4(1.0, 0.725, 0.161, 1.0); // yellow
 const vec4 TRAIL_COLOR_ACCENT = vec4(1.0, 0., 0., 1.0); // red-orange
-const float DURATION = .5;
+const float DURATION = 0.8;
 // Don't draw trail within that distance * cursor size.
 // This prevents trails from appearing when typing.
-const float DRAW_THRESHOLD = 1.5;
+const float DRAW_THRESHOLD = 0.5;
 // Don't draw trails within the same line: same line jumps are usually where
 // people expect them.
 const bool HIDE_TRAILS_ON_THE_SAME_LINE = false;
@@ -71,7 +71,7 @@ const bool HIDE_TRAILS_ON_THE_SAME_LINE = false;
 const float TAPER_FACTOR = 0.1;
 // The red-orange halo 1 - smoothstep(sdf, -0.01, 0.001) weighs < 0.5/255 once sdf exceeds this (normalized units);
 // used as the corridor-cull margin. Recompute it if the smoothstep constants below change.
-const float GLOW_REACH = 0.42;
+const float GLOW_REACH = 0.7;
 
 void mainImage(out vec4 fragColor, in vec2 fragCoord)
 {
