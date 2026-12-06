@@ -8,7 +8,7 @@ custom-shader-animation = always
 background = #000000
 foreground = #f0e6dc
 cursor-color = #ff6a00
-selection-background = #4a1f0a
+selection-background = #8a3a10
 selection-foreground = #ffffff
 palette = 0=#1a1a1a
 palette = 1=#ff3b1f
