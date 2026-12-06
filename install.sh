@@ -28,7 +28,7 @@ if ! command -v ghostty >/dev/null; then
 fi
 
 step "Fonte JetBrainsMono Nerd Font"
-if ! fc-list | grep -qi "JetBrainsMono Nerd Font"; then
+if ! fc-list : family | grep -i "JetBrainsMono Nerd Font" >/dev/null; then
     tmp="$(mktemp -d)"
     curl -fL "$FONT_URL" -o "$tmp/font.zip"
     mkdir -p ~/.local/share/fonts/JetBrainsMono
